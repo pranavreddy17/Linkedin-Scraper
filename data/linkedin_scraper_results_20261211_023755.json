@@ -1,0 +1,3748 @@
+{
+  "metadata": {
+    "scraped_at": "2026-12-11T02:37:55.048266",
+    "total_companies": 16,
+    "total_posts": 45,
+    "scraper_version": "3.0",
+    "grant_analysis_enabled": true,
+    "grant_detector_version": "2.0",
+    "confidence_threshold": 0.7,
+    "debug_mode": false
+  },
+  "grant_statistics": {
+    "total_posts": 45,
+    "grant_opportunities": 0,
+    "high_confidence_grants": 0,
+    "companies_with_grants": 0,
+    "funding_bodies_identified": [],
+    "average_confidence": 0.0,
+    "grant_details": []
+  },
+  "results": {
+    "https://www.linkedin.com/company/startup-india/": [
+      {
+        "url": "https://www.linkedin.com/posts/startup-india_startupindia-dpiit-activity-7536728551333531648-f3ph",
+        "timestamp": "16h",
+        "text": "🚀 Looking for Collateral-Free Credit for Your Startup?\n\nThe Credit Guarantee Scheme for Startups (CGSS) by DPIIT, implemented through NCGTC, facilitates access to collateral-free credit of up to ₹20 crore for eligible DPIIT-recognised startups through Banks, NBFCs and other eligible Financial Institutions (Member Institutions).\n\n📢 An important update for startups!\nThe branch details of Member Institutions under CGSS have now been updated on the Startup India website.\n\n📍 Startups can now:\n* Access the updated list of branches.\n* Identify and approach the relevant Member Institution branches.\n* Explore credit facilities under CGSS, subject to scheme eligibility and applicable terms.\n\n🔗 Explore the CGSS webpage:\nhttps://lnkd.in/gCPF5zNa\n\n💡 Take the next step towards accessing formal credit for your startup!\n\nDepartment for Promotion of Industry and Internal Trade\n\nShri Ateesh Singh\nSeema Charan\n\n#StartupIndia #DPIIT",
+        "scraped_at": "2026-12-11T02:37:55.048038",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.3106207147240639,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:26:22.032358",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 873,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "Startup India"
+                ],
+                "government_schemes": [
+                  "Startup India"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.292702317237854,
+              "similarities": [
+                0.2882062792778015,
+                0.30853599309921265,
+                0.39651748538017273,
+                0.18632857501506805,
+                0.28392326831817627
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [
+                "20",
+                "20",
+                "20"
+              ],
+              "financial_terms": [
+                "crore"
+              ],
+              "financial_score": 0.8,
+              "has_funding_amounts": true
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": [
+                  "crore",
+                  "₹",
+                  "up to"
+                ]
+              },
+              "context_score": 0.3,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.6686146855354309,
+              "adjusted_score": 0.33430734276771545,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/startup-india_startupindia-globalstartups-internationalmarketaccess-activity-7536727836322082817-wMpw",
+        "timestamp": "16h",
+        "text": "🌍 Startup India | International Market Access Opportunities\n\nTake your startup global!\n\nStartup India invites applications from DPIIT-recognised startups interested in participating in international events, global showcases and market access programmes facilitated through Startup India delegations.\n\nThrough this initiative, eligible startups will have the opportunity to express their interest in participating across multiple international platforms, explore new markets, showcase their innovations, connect with global stakeholders and build cross-border partnerships.\n\nStartups looking to expand their global footprint are encouraged to apply through the link below.\n\n🔗 Apply here: https://lnkd.in/dQRKDgkn\n\nSubmission of an application does not guarantee selection or participation. All opportunities will be subject to relevant approvals, eligibility requirements and applicable selection criteria.\n\nDepartment for Promotion of Industry and Internal Trade\n\nShri Ateesh Singh\nSana Dewan | Riya Bansal\n\n#StartupIndia #GlobalStartups #InternationalMarketAccess #IndianStartups #GlobalPartnerships",
+        "scraped_at": "2026-12-11T02:37:55.048051",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.2105932483077049,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:26:22.290580",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 974,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "Startup India"
+                ],
+                "government_schemes": [
+                  "Startup India"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.34052973985671997,
+              "similarities": [
+                0.36060255765914917,
+                0.3790373206138611,
+                0.38985711336135864,
+                0.3083239793777466,
+                0.2648276090621948
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.7805514931678772,
+              "adjusted_score": 0.3902757465839386,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/startup-india_tejas-startupindia-dpiit-activity-7536692704395747328-zEgY",
+        "timestamp": "18h Edited",
+        "text": "Startup India, DPIIT brings TEJAS to Araria, Bihar, to inspire young entrepreneurs and job creators 🚀\n\nOn 9 December 2026, Startup India, DPIIT, in collaboration with the District Administration, organised the TEJAS (Transforming Entrepreneurial Journeys Across States & Districts) Workshop at Shri Phanishwar Nath Renu Engineering College, Araria (SPNREC), to strengthen grassroots entrepreneurship and promote innovation among youth.\n\nThe programme was inaugurated by Shri Vinod Duhan, IAS, District Magistrate, Araria, who interacted with students and encouraged them to embrace innovation and entrepreneurship.\n\nRahul Mangla from Startup India, DPIIT, delivered a session on the Startup India ecosystem, covering DPIIT Startup Recognition, government support schemes, and opportunities for aspiring founders. The session emphasised the importance of transforming ideas into sustainable ventures and moving from job seekers to job creators.\n\nThe programme also featured an overview of state government schemes by the District Industries Centre, a session by PhonePe on digital payments, and an interactive discussion with local entrepreneurs who shared their experiences and insights.\n\nKey Highlights\n•\tEncouraging youth-led innovation, entrepreneurship, and employment generation.\n•\tParticipation of 200+ startup founders, aspiring entrepreneurs, students, and ecosystem stakeholders\n\nThrough TEJAS, Startup India, DPIIT, continues to take entrepreneurship awareness and support closer to aspiring founders across India's districts.\n\nDepartment for Promotion of Industry and Internal Trade\n\nShri Ateesh Singh\n\nPratiti S. | Rahul Mangla | Ravi Verhwani | Rohan Sachdeva\n\n#TEJAS #StartupIndia #DPIIT #NationalStartupAwards #Entrepreneurship #Innovation #Araria #Bihar",
+        "scraped_at": "2026-12-11T02:37:55.048056",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.2586853241920471,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:26:22.771806",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1663,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "Startup India"
+                ],
+                "government_schemes": [
+                  "Startup India"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.3558088541030884,
+              "similarities": [
+                0.3247632384300232,
+                0.48904433846473694,
+                0.4675508141517639,
+                0.29682403802871704,
+                0.20086178183555603
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "9 December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.8125598430633545,
+              "adjusted_score": 0.40627992153167725,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/ikpknowledgepark/": [
+      {
+        "url": "https://www.linkedin.com/posts/ikpknowledgepark_ikmc2026-acceleratedconvergence-aiinlifesciences-activity-7536762499207966720-zxqe",
+        "timestamp": "ikpknowledgepark",
+        "text": "𝗜𝗞𝗠𝗖 𝟮𝟬𝟮𝟲 | 𝗣𝗮𝗻𝗲𝗹 𝟰 – 𝗦𝗰𝗮𝗹𝗲 𝗶𝗻 𝘁𝗵𝗲 𝗔𝗴𝗲 𝗼𝗳 𝗔𝗜\n\nAs AI disrupts industries, the fourth panel discussion at the International Knowledge Millennium Conference (IKMC) had leaders from diverse sectors to explore how organisations are reimagining their operations, workforce capabilities and competitive strategies while balancing the urgency of AI adoption with responsible risk management.\n\nModerated by Deepanwita Chattopadhyay, Chairperson, IKP Knowledge Park, the panel featured:\n▪️ Dr. Chandrasekhar Nair – Director, Molbio Diagnostics & Co-founder, bigtec Private Limited \n▪️ Rajiv C. Lochan – Managing Director & CEO, Sundaram Finance\n▪️ Sarvesh Singh – Director & CEO, Lifesciences and Pharma Telangana\n▪️ Dr. Ezhil Subbian – Co-founder & CEO, String Bio Private Limited\n▪️ Anurag Asthana – MD & VP R&D, Olympus Corporation\n\n𝗞𝗲𝘆 𝘁𝗮𝗸𝗲𝗮𝘄𝗮𝘆𝘀 𝗳𝗿𝗼𝗺 𝘁𝗵𝗲 𝗱𝗶𝘀𝗰𝘂𝘀𝘀𝗶𝗼𝗻:\n🔹𝗥𝗲𝗶𝗺𝗮𝗴𝗶𝗻𝗲 𝘄𝗼𝗿𝗸𝗳𝗹𝗼𝘄𝘀 𝘄𝗶𝘁𝗵𝗼𝘂𝘁 𝗹𝗼𝘀𝗶𝗻𝗴 𝘁𝗵𝗲 𝗵𝘂𝗺𝗮𝗻 𝘁𝗼𝘂𝗰𝗵: AI should augment human capabilities, improve decision-making and enhance customer experiences while preserving trust and empathy.\n🔹 𝗔𝗜 𝗶𝗻 𝗯𝗶𝗼𝗺𝗮𝗻𝘂𝗳𝗮𝗰𝘁𝘂𝗿𝗶𝗻𝗴 – 𝗯𝗲𝘆𝗼𝗻𝗱 𝗱𝗶𝘀𝗰𝗼𝘃𝗲𝗿𝘆: While AI is transforming biological discovery, limited data constrains its application in bioprocessing. Predictive modelling, manufacturing data and access to the right capital are critical to enabling scale-up.\n🔹 𝗔𝗰𝗰𝗲𝗹𝗲𝗿𝗮𝘁𝗶𝗻𝗴 𝗠𝗲𝗱𝗧𝗲𝗰𝗵 𝗶𝗻𝗻𝗼𝘃𝗮𝘁𝗶𝗼𝗻: AI can reduce duplication, improve understanding of user requirements and accelerate product development without compromising safety or regulatory rigour.\n🔹 𝗗𝗲𝗺𝗼𝗰𝗿𝗮𝘁𝗶𝘀𝗶𝗻𝗴 𝗸𝗻𝗼𝘄𝗹𝗲𝗱𝗴𝗲 𝗶𝘀 𝗻𝗼𝘁 𝗱𝗲𝗺𝗼𝗰𝗿𝗮𝘁𝗶𝘀𝗶𝗻𝗴 𝘁𝗿𝗮𝗻𝘀𝗹𝗮𝘁𝗶𝗼𝗻: India must invest in translational capabilities and infrastructure to convert accessible knowledge into commercially viable products.\n🔹 𝗜𝗻𝘃𝗲𝘀𝘁 𝗶𝗻 𝗵𝘂𝗺𝗮𝗻 𝗰𝗮𝗽𝗮𝗯𝗶𝗹𝗶𝘁𝗶𝗲𝘀 𝗮𝗻𝗱 𝘀𝘂𝘀𝘁𝗮𝗶𝗻𝗮𝗯𝗹𝗲 𝗶𝗻𝗳𝗿𝗮𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲: AI adoption must be accompanied by industry-ready talent and institutional preparedness. \n🔹 𝗥𝗲𝗴𝘂𝗹𝗮𝘁𝗶𝗼𝗻 𝗺𝘂𝘀𝘁 𝗲𝘃𝗼𝗹𝘃𝗲 𝘄𝗶𝘁𝗵 𝘁𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆: Adaptive, digitally enabled and globally harmonised regulatory frameworks are essential to keeping pace with AI while ensuring safety and accountability.\n\nScaling in the age of AI is not simply about adopting technology faster. It is about building the human, organisational, financial and regulatory capabilities to translate technological advances into sustainable value.\n\nThanks to our moderator and panellists for an engaging cross-sector conversation on navigating disruption, building competitive advantage and scaling responsibly.\n\n#IKMC2026 #AcceleratedConvergence #AIinLifeSciences #ResponsibleAI",
+        "scraped_at": "2026-12-11T02:37:55.048061",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.08762453903754552,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:27:21.441051",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 2412,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.15019971132278442,
+              "similarities": [
+                0.12742164731025696,
+                0.2077201008796692,
+                0.15802602469921112,
+                0.1726001501083374,
+                0.08523064106702805
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "Finance",
+                "capital"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [
+                  "scale-up"
+                ],
+                "amounts": []
+              },
+              "context_score": 0.13333333333333333,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.870449960231781,
+              "adjusted_score": 0.4352249801158905,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/ikpknowledgepark_investtelangana-telanganaglobalsummit2026-activity-7536679040057810946-ClZw",
+        "timestamp": "ikpknowledgepark",
+        "text": "𝗜𝗞𝗣 𝗞𝗻𝗼𝘄𝗹𝗲𝗱𝗴𝗲 𝗣𝗮𝗿𝗸 𝗮𝘁 𝗜𝗻𝘃𝗲𝘀𝘁 𝗧𝗲𝗹𝗮𝗻𝗴𝗮𝗻𝗮 𝗚𝗹𝗼𝗯𝗮𝗹 𝗦𝘂𝗺𝗺𝗶𝘁 𝟮𝟬𝟮𝟲!\n\nWe were delighted to participate in the 𝗜𝗻𝘃𝗲𝘀𝘁 𝗧𝗲𝗹𝗮𝗻𝗴𝗮𝗻𝗮 𝗚𝗹𝗼𝗯𝗮𝗹 𝗦𝘂𝗺𝗺𝗶𝘁 𝟮𝟬𝟮𝟲, a platform that brought together government, industry, investors and innovators to explore opportunities for investment, growth and collaboration.\n\nAs part of the Life Sciences Cluster at the Summit, we showcased our innovation ecosystem, featuring five startups developing innovative solutions across life sciences, healthcare and medical technologies: D-NOME Pvt. Ltd.,  CTRL+Z, Footryx Healthcare Pvt Ltd, Helex, BeAble Health.\n\nThe Summit provided an excellent opportunity for our startups to showcase their technologies, engage with industry leaders, connect with potential partners and explore opportunities for collaboration and growth.\n\nWe are proud to contribute to Telangana's thriving life sciences and innovation ecosystem and support the next generation of entrepreneurs building solutions for global challenges.\n\n#InvestTelangana #TelanganaGlobalSummit2026 #TelanganaRising2047 #LifeSciences #StartupEcosystem\n\nInvest Telangana Global Summit 2026 | Invest Telangana |\nGovernment of Telangana | Lifesciences and Pharma Telangana | Telangana Rising | Sarvesh Singh | Dr. Hrishikesh Korada | Dr Divya S. | Sujoy D. | Dr Poulami Chaudhuri | Anirudh Nishtala | Sreehari K.G | K V S Pavan Choudary | \n\nPrashant Gaur | Apoorva Bhatnagar | Padmaja Konisetti | Dhanshree Thulkar, PhD, PMP® | Dedeepya Chermala | Vithal K Lakkineni, Ph.D. | Riya Sarkar, Ph.D | Sudha Kalyani Bommareddy, Ph.D. | Ravi Prasad Podili\n\nSatya Prakash Dash | Deepanwita Chattopadhyay | Sivaram Bandhakavi | Sharad Sharma | Utkarsh Palnitkar | Rajiv C. Lochan | Balganesh Tanjores |",
+        "scraped_at": "2026-12-11T02:37:55.048066",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.08771126896142958,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:27:21.902438",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1597,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.2717588543891907,
+              "similarities": [
+                0.27881407737731934,
+                0.36248981952667236,
+                0.3528270125389099,
+                0.2437451183795929,
+                0.12091809511184692
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "investment"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.6778976321220398,
+              "adjusted_score": 0.3389488160610199,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/ikpknowledgepark_cellculture-fluorescenceimaging-lifesciences-activity-7536293636142039041-j-al",
+        "timestamp": "ikpknowledgepark",
+        "text": "𝗛𝗮𝗻𝗱𝘀-𝗼𝗻 𝗧𝗿𝗮𝗶𝗻𝗶𝗻𝗴 𝗪𝗼𝗿𝗸𝘀𝗵𝗼𝗽 | 𝗠𝗮𝗺𝗺𝗮𝗹𝗶𝗮𝗻 𝗖𝗲𝗹𝗹 𝗖𝘂𝗹𝘁𝘂𝗿𝗲 & 𝗙𝗹𝘂𝗼𝗿𝗲𝘀𝗰𝗲𝗻𝗰𝗲 𝗜𝗺𝗮𝗴𝗶𝗻𝗴\n\nCalling all life sciences students and aspiring researchers looking to gain practical experience in mammalian cell culture!\n\nWe are hosting a one-day hands-on training 𝘄𝗼𝗿𝗸𝘀𝗵𝗼𝗽 𝗼𝗻 𝗠𝗮𝗺𝗺𝗮𝗹𝗶𝗮𝗻 𝗖𝗲𝗹𝗹 𝗖𝘂𝗹𝘁𝘂𝗿𝗲 & 𝗙𝗹𝘂𝗼𝗿𝗲𝘀𝗰𝗲𝗻𝗰𝗲 𝗜𝗺𝗮𝗴𝗶𝗻𝗴 at IKP BioNEST, Bengaluru.\n\nDesigned to bridge the gap between theoretical knowledge and practical laboratory skills, the workshop will cover everything from the fundamentals of aseptic techniques to live/dead cell imaging.\n\n𝗪𝗵𝗮𝘁 𝘆𝗼𝘂 𝘄𝗶𝗹𝗹 𝗹𝗲𝗮𝗿𝗻:\n🔹 Aseptic techniques and media preparation\n🔹 Cell freezing and thawing\n🔹 Cell counting and viability assessment\n🔹 Live/dead cell imaging\n\nParticipants will gain practical laboratory experience and receive a certificate of participation.\n\n𝗪𝗵𝗼 𝗰𝗮𝗻 𝗽𝗮𝗿𝘁𝗶𝗰𝗶𝗽𝗮𝘁𝗲?\n\nFinal-year UG and PG students in Biotechnology, Microbiology, Biochemistry and other life sciences disciplines, PhD scholars, and beginners looking to pursue cell culture research. No prior experience is required.\n\n𝗗𝗮𝘁𝗲: 19 December 2026\n𝗧𝗶𝗺𝗲: 10:30 AM – 5:00 PM\n𝗩𝗲𝗻𝘂𝗲: IKP BioNEST, IKP EDEN, Tavarekere Main Road, S.G. Palya, Bengaluru \n\n𝗥𝗲𝗴𝗶𝘀𝘁𝗿𝗮𝘁𝗶𝗼𝗻 𝗙𝗲𝗲:\nUG/PG students: ₹1,600\nPhD scholars and others: ₹2,000\n\nTake this opportunity to strengthen your laboratory skills and build confidence in conducting cell culture research.\n\nLimited seats available. Register now to secure your spot!\n\n𝗥𝗲𝗴𝗶𝘀𝘁𝗲𝗿 𝗵𝗲𝗿𝗲: https://lnkd.in/dEqSv6ja\n\n𝗙𝗼𝗿 𝗾𝘂𝗲𝗿𝗶𝗲𝘀, 𝘄𝗿𝗶𝘁𝗲 𝘁𝗼: bionest@ikpknowledgepark.com\n\n#CellCulture #FluorescenceImaging #LifeSciences #Biotechnology \n\nSatya Prakash Dash | Dr. Priyankana Mukherjee | Poojitha D R \n\nBiotechnology Industry Research Assistance Council (BIRAC) \n\nDeepanwita Chattopadhyay | Utkarsh Palnitkar | Sivaram Bandhakavi| Sharad Sharma | Rajiv C. Lochan | Balganesh Tanjores | Sarvesh Singh",
+        "scraped_at": "2026-12-11T02:37:55.048071",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.29877847373485555,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:27:22.472827",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1696,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "BIRAC"
+                ],
+                "government_schemes": [
+                  "BIRAC"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.08278360962867737,
+              "similarities": [
+                0.12083736062049866,
+                0.07886071503162384,
+                0.10769212245941162,
+                0.0779135525226593,
+                0.028614288195967674
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "19 December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [
+                "1,600",
+                "2,000"
+              ],
+              "financial_terms": [],
+              "financial_score": 0.5,
+              "has_funding_amounts": true
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [
+                  "biotech",
+                  "IoT"
+                ],
+                "stages": [],
+                "amounts": [
+                  "₹"
+                ]
+              },
+              "context_score": 0.3,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.8544372916221619,
+              "adjusted_score": 0.42721864581108093,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/biotechnology-industry-research-assistance-council-birac-/": [
+      {
+        "url": "https://www.linkedin.com/posts/biotechnology-industry-research-assistance-council-birac-_biracpoweringbioinnovation-dbt-birac-activity-7536727072782688257-ypGT",
+        "timestamp": "16h",
+        "text": "#BIRACPoweringBioInnovation | Enabling Innovations to Make the Next Leap.\n\nThrough the Small Business Innovation Research Initiative (SBIRI), BIRAC facilitates early-stage research and technology development by industry and start-ups. The initiative also encourages collaboration with academic institutions, supporting the development and validation of innovative solutions up to TRL 6.\n\nFor more information, visit www.birac.nic.in\n\nDr Jitendra Singh | Dr. Rajesh Gokhale | Dr. Dhananjay Kumar Tiwary | Dr. Swapnil Sinha, PhD | CA Nidhi Shrivastava | Department of Biotechnology | Biotechnology Industry Research Assistance Council (BIRAC) | Dr. Sonali Tandon | Dr Artee | Dr. Vishwadeep Kapare \n\n#DBT #BIRAC  #SBIRI #SBIRISparksInnovation #Biotechnology #BiotechInnovation #Startups",
+        "scraped_at": "2026-12-11T02:37:55.048076",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.29068986952304837,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:27:58.608283",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 664,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "BIRAC",
+                  "SINE",
+                  "Department of Biotechnology"
+                ],
+                "government_schemes": [
+                  "BIRAC",
+                  "SINE",
+                  "Department of Biotechnology"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.28968602418899536,
+              "similarities": [
+                0.21468409895896912,
+                0.4339073896408081,
+                0.2770332098007202,
+                0.259927362203598,
+                0.262877881526947
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [
+                  "biotech",
+                  "IoT"
+                ],
+                "stages": [],
+                "amounts": [
+                  "up to"
+                ]
+              },
+              "context_score": 0.3,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.6894786357879639,
+              "adjusted_score": 0.34473931789398193,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/biotechnology-industry-research-assistance-council-birac-_dbt-birac-biotechinnovation-activity-7536656531195523073-Jmm_",
+        "timestamp": "21h Edited",
+        "text": "Participate in the poll! Have another perspective? Share it in the comments below.\n\nDr Jitendra Singh | Dr. Rajesh Gokhale | Dr. Dhananjay Kumar Tiwary | Dr. Swapnil Sinha, PhD | CA Nidhi Shrivastava | Department of Biotechnology | Biotechnology Industry Research Assistance Council (BIRAC) | MyGov India \n\n#DBT #BIRAC #BiotechInnovation #Biotechnology #LinkedInPoll",
+        "scraped_at": "2026-12-11T02:37:55.048081",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.2629798647761345,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:27:58.777298",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 303,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "BIRAC",
+                  "Department of Biotechnology"
+                ],
+                "government_schemes": [
+                  "BIRAC",
+                  "Department of Biotechnology"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.14814648032188416,
+              "similarities": [
+                0.15245385468006134,
+                0.18249468505382538,
+                0.19765102863311768,
+                0.1877688467502594,
+                0.02036403678357601
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [
+                  "biotech",
+                  "IoT"
+                ],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.19999999999999998,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.8303157091140747,
+              "adjusted_score": 0.41515785455703735,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/biotechnology-industry-research-assistance-council-birac-_dbt-birac-stem-activity-7536420389837651968-RFNE",
+        "timestamp": "1d Edited",
+        "text": "𝗦𝘁𝗿𝗲𝗻𝗴𝘁𝗵𝗲𝗻𝗶𝗻𝗴 𝗜𝗣 𝗠𝗮𝗻𝗮𝗴𝗲𝗺𝗲𝗻𝘁 𝗮𝗻𝗱 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝘆 𝗖𝗼𝗺𝗺𝗲𝗿𝗰𝗶𝗮𝗹𝗶𝘇𝗮𝘁𝗶𝗼𝗻 𝘁𝗵𝗿𝗼𝘂𝗴𝗵 𝗖𝗮𝗽𝗮𝗰𝗶𝘁𝘆 𝗕𝘂𝗶𝗹𝗱𝗶𝗻𝗴!\n\nBIRAC, in collaboration with STEM, is conducting a three-day 𝗖𝗼𝘂𝗿𝘀𝗲 𝗼𝗻 𝗜𝗣 𝗣𝗼𝗿𝘁𝗳𝗼𝗹𝗶𝗼 𝗠𝗮𝗻𝗮𝗴𝗲𝗺𝗲𝗻𝘁 𝗮𝗻𝗱 𝗖𝗼𝗺𝗺𝗲𝗿𝗰𝗶𝗮𝗹𝗶𝘇𝗮𝘁𝗶𝗼𝗻 from 8–10 December 2026 at BIRAC, New Delhi.\n\nThe programme has brought together 𝟯𝟳 𝗽𝗮𝗿𝘁𝗶𝗰𝗶𝗽𝗮𝗻𝘁𝘀 from diverse backgrounds to enhance their understanding and practical skills in intellectual property (IP) portfolio management, patent analytics, technology assessment, IP valuation, commercialization strategies, and technology transfer.\n\nThrough expert-led sessions and practical insights, the course aims to strengthen institutional and individual capacities to strategically manage IP assets and bridge the gap between research, innovation, and market-ready technologies.\n\nThis initiative reflects BIRAC's continued commitment to building a robust innovation ecosystem and strengthening India's technology commercialization landscape.\n\nDr. Jitendra Singh | Dr. Rajesh Gokhale | Dr. Dhananjay Kumar Tiwary | Dr. Swapnil Sinha, PhD | CA Nidhi Shrivastava | Department of Biotechnology | Biotechnology Industry Research Assistance Council (BIRAC) | Vinita Jindal, | Amit Katiyar | Varsha Padhi | Ayushi Kamthan | Neha Barak | Society for Technology Management (STEM) | (Vijay) K VijayRaghavan |  Kalpana Sastry Regulagedda \n\n#DBT #BIRAC #STEM #IPManagement #TechnologyCommercialization #IntellectualProperty #PatentAnalytics #TechnologyTransfer #InnovationEcosystem",
+        "scraped_at": "2026-12-11T02:37:55.048085",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.3208495491743088,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:27:59.477266",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1320,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "BIRAC",
+                  "Department of Biotechnology"
+                ],
+                "government_schemes": [
+                  "BIRAC",
+                  "Department of Biotechnology"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.2366856038570404,
+              "similarities": [
+                0.24135607481002808,
+                0.3515915274620056,
+                0.2733166217803955,
+                0.20060807466506958,
+                0.11655567586421967
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "10 December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [
+                  "biotech",
+                  "IoT"
+                ],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.19999999999999998,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.8138683438301086,
+              "adjusted_score": 0.4069341719150543,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/c-camp-india/": [
+      {
+        "url": "https://www.linkedin.com/posts/c-camp-india_amrinnovatorschool-indiafightsamr-ccamp-activity-7536769877437636608-by85",
+        "timestamp": "13h",
+        "text": "The energy at the #AMRInnovatorSchool is electric!\n\nParticipants are engaging with speakers, exchanging ideas, asking questions and putting their assumptions to the test.\n\nA key message from the modules: \"There is a log-scale difference between academic research and successfully taking a product to market.” Bridging that gap requires a fundamental shift in mindset and culture and that is precisely what this school aims to equip innovators with.\n\nInnovators actively engaged in a hands-on exercise, exploring how to define the INTENDED USE of their products and integrate RISK ASSESSMENT early into the product development process.\n\nThe discussions were facilitated by Peter J. Dailey, Betsy Wonderly Trainor and Olga Ordeig, who encouraged innovators to consider the practical realities of bringing a product to market.\n\nThis is what it looks like when academic curiosity meets product-development discipline.\n\n#IndiaFightsAMR #CCAMP #CARBX #AMR #IAIH\n\nTaslimarif Saiyed, PhD Office of the Principal Scientific Adviser to the Government of India Department of Biotechnology Rajesh Gokhale Biotechnology Industry Research Assistance Council (BIRAC) India-DST StartupIndia Atal Innovation Mission Official NITI Aayog Department of Health and Family Welfare Services - Govt. of Karnataka Indian Council of Medical Research (ICMR) National Centre for Disease Control, Ministry of Health & Family Welfare Department of Health Research (DHR) MoHFW, GoI Department of Pharmaceuticals IT BT Department, Karnataka Startup Karnataka The International Centre for Antimicrobial Resistance Solutions (ICARS) Global Antibiotic R&D Partnership (GARDP) World Health Organization South-East Asia World Health Organization Gates Foundation India Wellcome Trust FIND Drugs for Neglected Diseases initiative (DNDi) Elizabeth Amiott Betsy W. Peter J. Dailey Olga Ordeig",
+        "scraped_at": "2026-12-11T02:37:55.048090",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.27288918018341063,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:28:35.171409",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1790,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "BIRAC",
+                  "DST",
+                  "Department of Biotechnology",
+                  "Atal Innovation Mission",
+                  "NITI Aayog",
+                  "Government of India"
+                ],
+                "government_schemes": [
+                  "BIRAC",
+                  "DST",
+                  "Department of Biotechnology",
+                  "Atal Innovation Mission",
+                  "NITI Aayog",
+                  "Government of India"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.2018003761768341,
+              "similarities": [
+                0.21162045001983643,
+                0.25369030237197876,
+                0.2095087170600891,
+                0.32257336378097534,
+                0.011608961969614029
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [
+                  "biotech",
+                  "IoT"
+                ],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.19999999999999998,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9047649502754211,
+              "adjusted_score": 0.45238247513771057,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/c-camp-india_iaih-indiafightsamr-ccamp-activity-7536751943596027904-ENz6",
+        "timestamp": "15h",
+        "text": "The 2nd Edition of the “C-CAMP CARB-X AMR Innovator School” is officially underway in Bengaluru brought back by popular demand!\n\nIVD product development is a critical part of a contextual and holistic approach to antimicrobial stewardship and protecting our antibiotics as well as patient lives.\n\nCentre for Cellular and Molecular Platforms (C-CAMP) under the India AMR Innovation Hub #IAIH is collaborating with IAIH partner CARB-X to bring world's top infectious disease diagnostic experts to India to foster indigenous AMR IVD innovation. \n\nOpening the school, Dr. Taslimarif Saiyed, Director-CEO, C-CAMP, challenged innovators to focus on creating value, and translating it into tangible impact and value capture by productising their technology.\n\nPeter Dailey, IVD product development expert and Innovator School mentor, set the tone for the journey ahead:\n\n\"We are not here to inform you, we are here to transform you.\"\n\nBecause the world doesn't just need more research. “It needs solutions that reach patients.”\n\nThe journey to turn AMR innovation into real-world impact begins here.\n\n#IndiaFightsAMR #CCAMP #CARBX #AMR #IAIH\n \nTaslimarif Saiyed, PhD Office of the Principal Scientific Adviser to the Government of India Department of Biotechnology Rajesh Gokhale Biotechnology Industry Research Assistance Council (BIRAC) India-DST StartupIndia Atal Innovation Mission Official NITI Aayog Department of Health and Family Welfare Services - Govt. of Karnataka Indian Council of Medical Research (ICMR) National Centre for Disease Control, Ministry of Health & Family Welfare Department of Health Research (DHR) MoHFW, GoI Department of Pharmaceuticals IT BT Department, Karnataka Startup Karnataka The International Centre for Antimicrobial Resistance Solutions (ICARS) Global Antibiotic R&D Partnership (GARDP) World Health Organization South-East Asia World Health Organization Gates Foundation India Wellcome Trust FIND Drugs for Neglected Diseases initiative (DNDi) Elizabeth Amiott Betsy W. Peter J. Dailey Olga Ordeig",
+        "scraped_at": "2026-12-11T02:37:55.048095",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.26981048032641414,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:28:35.408311",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1979,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "BIRAC",
+                  "DST",
+                  "C-CAMP",
+                  "Department of Biotechnology",
+                  "Atal Innovation Mission",
+                  "NITI Aayog",
+                  "Government of India"
+                ],
+                "government_schemes": [
+                  "BIRAC",
+                  "DST",
+                  "C-CAMP",
+                  "Department of Biotechnology",
+                  "Atal Innovation Mission",
+                  "NITI Aayog",
+                  "Government of India"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.199280247092247,
+              "similarities": [
+                0.15164503455162048,
+                0.2814446985721588,
+                0.20135152339935303,
+                0.3510504961013794,
+                0.010909526608884335
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [
+                  "biotech",
+                  "IoT"
+                ],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.19999999999999998,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.7967377305030823,
+              "adjusted_score": 0.39836886525154114,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/c-camp-india_hiringalert-biology-machinelearning-activity-7536366123446083585-9iGR",
+        "timestamp": "1d",
+        "text": "📢#HiringAlert — C-CAMP is hiring for 3 exciting roles at the intersection of #Biology and #MachineLearning\n\n📌Scientist, Molecular Biology - 1\n\n📌Scientist, Protein Sciences - 1\n\n📌Principal Scientist, Protein Engineering - 1\n\nYou will join a growing multidisciplinary team supporting a cutting-edge protein design and engineering programme, working closely with machine learning scientists in rapid design-build-test cycles across enzymes, miniproteins and antibody formats. \n\nApply by sending your CV to \n✉️careers@rails.bio\nwith position mentioned in subject line. \n\nDeadline: 20th December, 2026\n\nTaslimarif Saiyed, PhD ABLE - Association of Biotechnology Led Enterprises MeitY Startup Hub Office of the Principal Scientific Adviser to the Government of India Startup India Invest India Biotechnology Industry Research Assistance Council (BIRAC) Department of Biotechnology India-DST Biopatrika BioTecNika IndiaBioscience IBS DBT/Wellcome Trust India Alliance Next Big Innovation Labs® Biotech Consortium India Limited (BCIL) Ashoka University National Centre for Biological Sciences Tata Institute for Genetics and Society, India Institute for Stem Cell Science and Regenerative Medicine (BRIC-inStem) BRIC DBT Indian Institute of Science (IISc) Department of Bioengineering, IISc Jawaharlal Nehru Centre for Advanced Scientific Research (JNCASR) Raman Research Institute Indian Institute of Technology, Madras IIT Bombay Indian Institute of Technology, Delhi Shaastra Magazine IIT Madras Indian Institute of Technology Kanpur IISER Bhopal Indian Institute of Science Education and Research (IISER), Pune Plaksha University Suresh Ramu",
+        "scraped_at": "2026-12-11T02:37:55.048100",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.4306363786756993,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:28:35.648644",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1585,
+            "pattern_analysis": {
+              "total_score": 0.4,
+              "category_scores": {
+                "strong_indicators": 0.4,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "Apply by"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "BIRAC",
+                  "DST",
+                  "Startup India",
+                  "C-CAMP",
+                  "Department of Biotechnology",
+                  "Government of India"
+                ],
+                "government_schemes": [
+                  "BIRAC",
+                  "DST",
+                  "Startup India",
+                  "C-CAMP",
+                  "Department of Biotechnology",
+                  "Government of India"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.20904715359210968,
+              "similarities": [
+                0.2294023633003235,
+                0.23268696665763855,
+                0.3003532886505127,
+                0.25315186381340027,
+                0.02964121289551258
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [
+                "Deadline",
+                "Apply by"
+              ],
+              "temporal_score": 0.4,
+              "has_deadlines": true
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [
+                  "biotech",
+                  "IoT"
+                ],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.19999999999999998,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.7711722254753113,
+              "adjusted_score": 0.38558611273765564,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/iitmandicatalyst/": [
+      {
+        "url": "https://www.linkedin.com/posts/iitmandicatalyst_logojech-iitmandicatalyst-startupsuccess-activity-7536311457307688961-Hu9p",
+        "timestamp": "1d Edited",
+        "text": "🚀 Another Milestone for Our Incubated Startup – LoGoJeCh Technologies!\n\nWe are proud to share that LoGoJeCh Technologies, an incubated startup at IIT Mandi Catalyst, has been selected for Cohort 1 of MC²+ Ignite!\n\nThe team received recognition for its selection from Shri Neeraj Mittal, Ministry of Petroleum and Natural Gas, during the 29th Energy & Technology Meet (ETM) in Goa, in the presence of Hon’ble Minister Shri Hardeep Singh Puri.\n\nAdding to this achievement, Oil and Natural Gas Corporation Limited (ONGC) felicitated LoGoJeCh Technologies at the ONGC Startup Conclave 2026, held at Taj, Delhi, and granted the startup a Letter of Intent (LoI) to work together.\n\nThe achievements were also featured and highlighted by the MeitY- nasscom Center of Excellence – IoT & AI, bringing further visibility to the startup's work.\n\nWhat makes LoGoJeCh stand out?\nLoGoJeCh Technologies is a deep-tech startup developing indigenous AI- and IoT-powered hardware and software solutions for critical sectors such as energy, oil & gas, utilities, safety, and public infrastructure.\n\nIts innovative pipeline monitoring system uses AI and IoT to continuously monitor pipeline health remotely over GSM or satellite networks. It provides operators with real-time data, alerts, and early warnings of potential corrosion risks, helping them improve pipeline safety and make maintenance more efficient.\n\n👏 Congratulations to Bhargav Ram Ambati and the entire LoGoJeCh Technologies team!\n\nThese achievements reflect the team's hard work and commitment to building meaningful technology solutions for critical infrastructure. We look forward to seeing the impact they create in the energy and infrastructure sectors.\n\nDipankar Deb | Hitesh Shrimali | Ajoy Pathak | Sudeep Dey | Rishi S.\n\n#LoGoJeCh #IITMandiCatalyst #StartupSuccess #StartupIndia #DeepTech #AI #IoT #EnergyTech #OilAndGas #PipelineMonitoring #Innovation #StartupEcosystem #ONGC #MC2Ignite",
+        "scraped_at": "2026-12-11T02:37:55.048105",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.15390936225652696,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:29:06.792948",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1764,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.6
+              },
+              "matched_patterns": [
+                "Congratulations to",
+                "selected for"
+              ],
+              "pattern_count": 2
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "NASSCOM"
+                ],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": [
+                  "NASSCOM"
+                ]
+              },
+              "entity_score": 0.4,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.2640940546989441,
+              "similarities": [
+                0.2423466444015503,
+                0.3181946575641632,
+                0.3523688316345215,
+                0.3047165870666504,
+                0.10284349322319031
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [
+                  "IoT"
+                ],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.09999999999999999,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9718101620674133,
+              "adjusted_score": 0.48590508103370667,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/iitmandicatalyst_connecting-with-our-incubated-startups-activity-7535659564814286850-6bkE",
+        "timestamp": "3d",
+        "text": "🌿 Connecting with Our Incubated Startups! | 1 Tree Wellness Private Limited\n\nProf. Dipankar Deb, Faculty In-charge & Director – Incubation, IIT Mandi Catalyst, recently visited 1 Tree Wellness Private Limited in Chandigarh and interacted with Dr. Dr. Achal Duggal, Founder & Director of the company.\n\n1 Tree Wellness is working to bring the goodness of traditional Ayurveda into modern-day wellness through science-backed formulations. The company believes that nature has a lot to offer when it comes to our health and well-being, and its aim is to make this ancient knowledge more accessible in today's world.\n\nBy combining traditional Ayurvedic herbs with ethical sourcing and modern quality standards, 1 Tree Wellness is developing products that bring together the best of nature, tradition, and science.\n\nDuring the visit, Prof. Deb learned more about the company's journey, its approach to wellness, and its efforts to turn traditional Ayurvedic knowledge into meaningful products for today's consumers.\n\nAt IIT Mandi Catalyst, staying connected with our startups is important. These interactions help us understand their progress, celebrate their efforts, and support them as they continue to grow and make a difference.\n\nHitesh Shrimali | Ajoy Pathak | Sudeep Dey | Rishi S.\n\n#IITMandi #IITMandiCatalyst #StartupIndia #Incubation #Entrepreneurship #StartupEcosystem #StartupInHill #1TreeWellness #Ayurveda #WellnessInnovation #StartupEcosystem #Entrepreneurship",
+        "scraped_at": "2026-12-11T02:37:55.048111",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.046863215416669844,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:29:07.027299",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1276,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.18900732696056366,
+              "similarities": [
+                0.07489163428544998,
+                0.23171760141849518,
+                0.2457103729248047,
+                0.26299870014190674,
+                0.12971831858158112
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.7404846549034119,
+              "adjusted_score": 0.37024232745170593,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/iitmandicatalyst_startupspotlight-preserwe-iitmandi-activity-7535559673823899648-Trhq",
+        "timestamp": "3d",
+        "text": "🚀 #StartupSpotlight | #PREserwe\nTurning Sewer Waste into an Opportunity for Cleaner, Healthier Cities!\n\nMeet PREserwe, an IIT Mandi Catalyst-incubated startup founded by Dhruven Bhalerao (Founder & CIO), working to tackle one of the often-overlooked challenges of urban life: waste accumulating in sewer systems.\nInstead of dealing with pollution after it reaches rivers or sewage treatment plants (STPs), PREserwe focuses on stopping it at the source by intercepting waste directly from sewer lines.\n\nIts innovative Chakravyuh system and Abhimanyu robotic arm are designed to capture waste, reduce the need for manual scavenging, and improve the efficiency of wastewater management.\n\nWhy does this matter?\nPoorly managed sewer waste can contribute to water pollution, clogged drainage systems, urban flooding, and risks to sanitation workers. By addressing these challenges upstream, PREserwe aims to:\n♻️ Prevent waste from entering rivers and waterways\n💧 Support more efficient wastewater treatment\n🛡️ Reduce manual intervention and improve worker safety\n🏙️ Minimise sewer blockages and associated flooding risks\n🔄 Recover plastic and sludge for resource reuse, supporting a circular economy\n\nBy rethinking how cities manage sewer waste, PREserwe is working towards cleaner water systems, safer working conditions, and more sustainable urban infrastructure.\n\nBecause cleaner cities begin with solving problems at their source!\n\nDipankar Deb | Hitesh Shrimali | Ajoy Pathak | Sudeep Dey | Rishi S.\n\n#IITMandi #IITMandiCatalyst #StartupIndia #Incubation #Entrepreneurship #StartupEcosystem #StartupInHill #WastewaterManagement #WaterPollution #CleanWater #UrbanSustainability #ClimateTech #DeepTech #SocialImpact #SustainableInnovation",
+        "scraped_at": "2026-12-11T02:37:55.048115",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.033830980956554416,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:29:07.257859",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1466,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.10791230201721191,
+              "similarities": [
+                0.07704612612724304,
+                0.1263391077518463,
+                0.098941370844841,
+                0.1859436333179474,
+                0.05129125714302063
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.705765426158905,
+              "adjusted_score": 0.3528827130794525,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/madeit-iiitdm/": [
+      {
+        "url": "https://www.linkedin.com/posts/madeit-iiitdm_were-hiring-incubation-associate-entry-level-activity-7531963543831777280-glYJ",
+        "timestamp": "1w Edited",
+        "text": "We’re hiring: Incubation Associate (Entry-Level) at MaDeIT Innovation Foundation | IIITDM Kancheepuram\n\nMaDeIT Innovation Foundation invites applications for the position of Incubation Associate to support startup incubation and innovation initiatives.\n\nWe’re looking for a proactive and motivated individual with a strong interest in startups, entrepreneurship, and technology-driven innovation.\n\nWhat you’ll bring:\n• An academic background in Science or Engineering, and/or relevant experience in Finance, Marketing, Business Development, or Management\n• Familiarity with the startup ecosystem and the challenges early-stage ventures face (an added advantage)\n\nLocation: IIITDM Kancheepuram, Chennai (On-site)\n\nSend your updated resume and a brief cover letter to incubation_madeit@iiitdm.ac.in with the subject line “Application for Incubation Associate – [Your Name]”.\n\nKnow someone who would be a great fit? Please share this post.\n\nDr. Gayathri Sathyamoorthy | Poornasivan Y S | Iniyavan M | Karthick M | StartupTN",
+        "scraped_at": "2026-12-11T02:37:55.048120",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.2351882246136665,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:30:11.593143",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1006,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "SINE"
+                ],
+                "government_schemes": [
+                  "SINE"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.34322014451026917,
+              "similarities": [
+                0.3237244784832001,
+                0.3917295038700104,
+                0.40146052837371826,
+                0.42639195919036865,
+                0.1727941632270813
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "Finance"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.5482081174850464,
+              "adjusted_score": 0.2741040587425232,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/madeit-iiitdm_biologicalknowledge-bioinspiredinnovation-activity-7535947621631451137-0O1q",
+        "timestamp": "2d",
+        "text": "𝘕𝘢𝘵𝘶𝘳𝘦 𝘪𝘴 𝘮𝘰𝘳𝘦 𝘵𝘩𝘢𝘯 𝘢 𝘴𝘰𝘶𝘳𝘤𝘦 𝘰𝘧 𝘪𝘯𝘴𝘱𝘪𝘳𝘢𝘵𝘪𝘰𝘯. 𝘐𝘵 𝘪𝘴 𝘢 𝘴𝘰𝘶𝘳𝘤𝘦 𝘰𝘧 𝘬𝘯𝘰𝘸𝘭𝘦𝘥𝘨𝘦.\n\nJoin us for the workshop on 𝗕𝗶𝗼-𝗶𝗻𝘀𝗽𝗶𝗿𝗲𝗱 𝗦𝘆𝘀𝘁𝗲𝗺𝗮𝘁𝗶𝗰 𝗣𝗿𝗼𝗱𝘂𝗰𝘁 𝗗𝗲𝘀𝗶𝗴𝗻 and explore how understanding nature's solutions can inspire new approaches to engineering and product development.\n\nDiscover how biological knowledge resources can help identify useful principles and translate them into practical applications.\n\nLook beyond what nature does. Understand how it works.\n\n📅 19 December 2026 | 10:00 AM onwards |📍 MaDeIT Innovation Foundation, IIITDM Kancheepuram\n\nRegister now and be part of the learning experience!\n\n#BiologicalKnowledge #BioInspiredInnovation #ProductDesign #EngineeringResearch #BioInspiredDesign #ProductInnovation #SystematicInnovation #ProductDevelopment \n\nDr. Gayathri Sathyamoorthy | SIDI IIITDM | Iniyavan M | Karthick M | Jayachandra Bingi",
+        "scraped_at": "2026-12-11T02:37:55.048124",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.08877830773591995,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:30:12.077785",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 678,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.15004828572273254,
+              "similarities": [
+                0.1084381490945816,
+                0.24478088319301605,
+                0.19197094440460205,
+                0.17732980847358704,
+                0.02772171050310135
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "19 December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.8508425951004028,
+              "adjusted_score": 0.4254212975502014,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/madeit-iiitdm_bioinspireddesign-productinnovation-systematicinnovation-activity-7533846671198384128-leUe",
+        "timestamp": "1w",
+        "text": "How can nature inspire the way we solve engineering challenges and design products?\n\nJoin us for a hands-on workshop on Bio-inspired Systematic Product Design, organised by MaDeIT Innovation Foundation, IIITDM Kancheepuram.\n\nThe workshop brings together industry professionals, R&D teams, engineers, product designers and academic innovators to explore how biological systems and natural mechanisms can inspire systematic approaches to product innovation and development.\n\n📅 19 December 2026 | 10:00 AM onwards |📍 MaDeIT Innovation Foundation, IIITDM Kancheepuram\n\nRegister now and be part of the learning experience!\n\n#BioInspiredDesign #ProductInnovation #SystematicInnovation #ProductDevelopment #MaDeIT #IIITDM\n\nDr. Gayathri Sathyamoorthy | SIDI IIITDM | Iniyavan M | Karthick M | FaMeTN | TNSkill Corporation",
+        "scraped_at": "2026-12-11T02:37:55.048129",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.08327677890658378,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:30:12.275682",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 717,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.15051765739917755,
+              "similarities": [
+                0.10893844813108444,
+                0.2721344828605652,
+                0.19560407102108002,
+                0.21026763319969177,
+                -0.03435633331537247
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "19 December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.6279652118682861,
+              "adjusted_score": 0.31398260593414307,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/society-for-innovation-and-entrepreneurship---iit-bombay/": [
+      {
+        "url": "https://www.linkedin.com/posts/society-for-innovation-and-entrepreneurship---iit-bombay_constructiontech-proptech-deeptech-activity-7536697247028273154-kS7i",
+        "timestamp": "18h",
+        "text": "Managing multiple construction sites comes with its own challenges. Keeping track of progress across locations requires the right information at the right time.\n\nIf you were managing such a project, which approach would you choose?\n\nTell us your pick in the comments! 👇\nCurious to see how technology is making this easier? Stay tuned as we bring you a closer look at an innovative solution transforming construction site monitoring.\n\n#ConstructionTech #PropTech #DeepTech #SiteMonitoring #ConstructionInnovation #SINEIITBombay\n\nNishant Sharma | Prasad Shetty | Rashmi Mahajani | Kanan Dhebar | Pranita Phatak | Aparna Anand | Jayshree Nayak | Indian Institute of Technology, Bombay",
+        "scraped_at": "2026-12-11T02:37:55.048134",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.032464122772216795,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:30:45.366242",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 590,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.10225343704223633,
+              "similarities": [
+                0.08977556228637695,
+                0.0918915867805481,
+                0.13306522369384766,
+                0.10989584028720856,
+                0.08663900196552277
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.6850442886352539,
+              "adjusted_score": 0.34252214431762695,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/society-for-innovation-and-entrepreneurship---iit-bombay_sineiitbombay-startupspotlight-startupachievements-activity-7536314864273612800-a5BH",
+        "timestamp": "1d",
+        "text": "Startup Spotlight! 🌟\n\nAnother achievement to celebrate from the SINE startup community!\n\nCAInatics, the Enterprise Vision Intelligence Platform by Constems-AI Systems (CAI), has won recognition as the Most Innovative AI Product (Startup) at the ET Awards 2026. 🏆\n\nWith Vision AI opening up new possibilities across industries, CAInatics represents the growing role of AI in helping businesses interpret visual information and gain insights into real-world operations.\n\nCongratulations to Team Constems AI on this recognition!\n\n#SINEIITBombay #StartupSpotlight #StartupAchievements #VisionAI #ETAwards2026\n\nAmit Singh | Amit Srivastava\n\nNishant Sharma | Prasad Shetty | Rashmi Mahajani | Kanan Dhebar | Pranita Phatak | Aparna Anand | Jayshree Nayak | Hari Tiwari | Indian Institute of Technology, Bombay",
+        "scraped_at": "2026-12-11T02:37:55.048138",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.2033491665124893,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:30:45.561492",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 723,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.3
+              },
+              "matched_patterns": [
+                "Congratulations to"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "SINE"
+                ],
+                "government_schemes": [
+                  "SINE"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.259389728307724,
+              "similarities": [
+                0.2397516518831253,
+                0.3730379045009613,
+                0.34104007482528687,
+                0.23748579621315002,
+                0.10563322901725769
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9776282906532288,
+              "adjusted_score": 0.4888141453266144,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/society-for-innovation-and-entrepreneurship---iit-bombay_sineiitbombay-startupspotlight-startupachievements-activity-7535931283017949184-HC10",
+        "timestamp": "2d",
+        "text": "Startup Spotlight! 🌟\n\nA proud moment for SINE and its startup community!\n\nAugmen.IO emerged as the winner of the FinEDGE Startup PitchArena 2026, held on 20 November at ASPIRE IITB Research Park Foundation.\n\nCongratulations to Team Augmen.io on this achievement! 🏆\n\n#SINEIITBombay #StartupSpotlight #StartupAchievements #FinEDGE2026\n\nSaurabh Awasthi | Amit Pandey\n\nNishant Sharma | Prasad Shetty | Rashmi Mahajani | Kanan Dhebar | Pranita Phatak | Aparna Anand | Jayshree Nayak | Hari Tiwari | Indian Institute of Technology, Bombay",
+        "scraped_at": "2026-12-11T02:37:55.048143",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.26076418459415435,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:30:45.788613",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 463,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.6
+              },
+              "matched_patterns": [
+                "Congratulations to",
+                "winner of"
+              ],
+              "pattern_count": 2
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "SINE",
+                  "ITC"
+                ],
+                "government_schemes": [
+                  "SINE"
+                ],
+                "corporate_funders": [
+                  "ITC"
+                ],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.24325963854789734,
+              "similarities": [
+                0.2989382743835449,
+                0.2972877323627472,
+                0.3282393217086792,
+                0.21966509521007538,
+                0.07216791808605194
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9710095524787903,
+              "adjusted_score": 0.48550477623939514,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/nsrceliimb/": [
+      {
+        "url": "https://www.linkedin.com/posts/nsrcel_iimb_nsrcel-velocity-bluehillvc-activity-7536745117769109504-Ecmv",
+        "timestamp": "15h Edited",
+        "text": "🚀 Taking your Spacetech or Defencetech innovation from prototype to market?\nYour next big opportunity to connect with investors starts here!\n\nVelocity - Kotak BizLabs Accelerator Programme, a CSR initiative by Kotak Mahindra Bank in partnership with NSRCEL is hosting Pitchfest in association with Bluehill.VC for Spacetech and Defencetech startups at TRL 3–6 that are raising their pre-seed round.\n\nShowcase your technology, pitch directly to investors, including Bluehill.VC, gain expert feedback and build strategic connections to accelerate your journey from prototype to market.\n\nEvent Details:\n📅 Date: 17th December 2026 (Thursday)\n⏰ Time: 10:00 AM onwards\n📍 Venue: IIM Bangalore (venue will be shared with confirmed participants)\n\nIf you're building innovative solutions for the space or defence ecosystem, this is your opportunity to get noticed by the right investors and ecosystem partners.\n\nApply now and take your innovation to the next stage - https://luma.com/xwpv743h\n\nAnoop Mohan Sanket Panda Piyush Joshi\n\nNeethu Cherian Manas Agnihotri Valencia P Artha Kota Pradhyanand Kumbhare Pranav Chaturvedi Manika Gulati\n#NSRCEL #Velocity #BluehillVC #Spacetech #Defencetech #Startups #Pitchfest #pitchday #technology",
+        "scraped_at": "2026-12-11T02:37:55.048148",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.4780731642246247,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:31:30.208057",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1096,
+            "pattern_analysis": {
+              "total_score": 0.4,
+              "category_scores": {
+                "strong_indicators": 0.4,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "Apply now"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "NSRCEL",
+                  "ITC"
+                ],
+                "government_schemes": [
+                  "NSRCEL"
+                ],
+                "corporate_funders": [
+                  "ITC"
+                ],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.28665122389793396,
+              "similarities": [
+                0.3407471776008606,
+                0.3108205795288086,
+                0.37736278772354126,
+                0.2752748429775238,
+                0.12905073165893555
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "17th December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "seed",
+                "round"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [
+                  "pre-seed",
+                  "seed",
+                  "prototype"
+                ],
+                "amounts": []
+              },
+              "context_score": 0.4000000000000001,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.8030192255973816,
+              "adjusted_score": 0.4015096127986908,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/nsrcel_iimb_impactorbit-nsrcel-capgemini-activity-7536701278236770305-GgjV",
+        "timestamp": "18h",
+        "text": "For founders creating pathways to better livelihoods and a more skilled India.\n\nAre you equipping people with skills that lead to meaningful employment? Helping artisans access wider markets? Enabling underserved entrepreneurs to access financial opportunities?\n\nIf your solution is already making an impact and you're ready to take it to the next level, this is your opportunity to scale.\n\nImpact Orbit – Skilling & Livelihood Innovations, a CSR initiative by Capgemini in partnership with NSRCEL, invites applications from early-revenue social ventures, both non-profit and for-profit, working to transform India's skilling and livelihood ecosystem.\n\nGet access to expert mentoring, fundraising support and the opportunity to receive grants to accelerate your impact.\n\nApplication are open now - https://lnkd.in/eU5M7App\n\nLearn more about the program here - https://lnkd.in/duGBmMZ5\n\nRameez Roshan Shreya Sinha Sujanya Poojari Shivam Punjabi Manika Gulati\n#ImpactOrbit #NSRCEL #Capgemini #SocialImpact #SocialEnterprise #Livelihoods #Skilling",
+        "scraped_at": "2026-12-11T02:37:55.048152",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.3115353935956955,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:31:30.409310",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 902,
+            "pattern_analysis": {
+              "total_score": 0.4,
+              "category_scores": {
+                "strong_indicators": 0.4,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "Application are open"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "NSRCEL"
+                ],
+                "government_schemes": [
+                  "NSRCEL"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.35113415122032166,
+              "similarities": [
+                0.3236176371574402,
+                0.4270956516265869,
+                0.37884795665740967,
+                0.3045552670955658,
+                0.3215542435646057
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.7546108365058899,
+              "adjusted_score": 0.37730541825294495,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/nsrcel_iimb_nsrcel-impactorbit-socialenterprise-activity-7536675042902904832-sV-n",
+        "timestamp": "20h Edited",
+        "text": "It's Tomorrow!\n\nWhat does it take to build a social enterprise that creates lasting livelihood impact?\n\nBeyond a strong idea, building a sustainable social enterprise calls for resilient business models, financial sustainability, and the ability to balance business growth with social impact.\n\nAs part of Impact Orbit – Skilling and Livelihood, a CSR initiative by Capgemini in partnership with NSRCEL, join the webinar: \"Built to Last : Creating a Resilient Social Enterprise for Livelihoods\"\n\nHear from esteemed panelists as they discuss the challenges of building and sustaining social enterprises, creating livelihood opportunities, and strengthening business models for long-term impact.\n\n🎙️ Panelists:\nAbhejit Agarwal, Senior Vice President & Head – Sustainability and CSR, Axis Bank\nSridhar Pabbisetty, Mentor, NSRCEL\nRajesh Navaneetham, Mentor, NSRCEL and Founder & CEO, Simpliwise Consulting Pvt. Ltd.\nMalavika R Harita, Resident Mentor, NSRCEL (Moderator)\n\n📅 11th December 2026 (tomorrow)\n⏰ 3:00 PM onwards\n\nRegister Now - https://luma.com/krl70q9f\n\nBuilding solutions in skilling and livelihoods? Join the conversation, learn from experienced practitioners, and explore how Impact Orbit can support your startup's journey.\n\nRameez Roshan Shreya Sinha Shivam Punjabi Sujanya Poojari Manika Gulati\n#NSRCEL #ImpactOrbit #SocialEnterprise #Skilling #Livelihoods #SocialImpact #StartupEcosystem",
+        "scraped_at": "2026-12-11T02:37:55.048157",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.29559800818562504,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:31:30.620764",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1272,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "SINE",
+                  "NSRCEL"
+                ],
+                "government_schemes": [
+                  "SINE",
+                  "NSRCEL"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.23746852576732635,
+              "similarities": [
+                0.20814892649650574,
+                0.2788064479827881,
+                0.21362531185150146,
+                0.17484025657176971,
+                0.31192171573638916
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "11th December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.5991091728210449,
+              "adjusted_score": 0.29955458641052246,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/derbifoundation/": [
+      {
+        "url": "https://www.linkedin.com/posts/derbifoundation_founders-mentors-partners-activity-7510992084678381568-M1W9",
+        "timestamp": "2mo",
+        "text": "🚀 Final Call – Applications Close Today!\n\nA big thank you to all the #founders, #mentors, and #partners who joined us for the #BreakfastMixer at #BHIVEChurchStreet, #Bengaluru on 29 September 2026. Your enthusiasm and insights made it a truly engaging morning of #networking and #collaboration.\n\nToday is the last day to submit the applications — don’t miss the chance to be part of #KarnatakaAccelerationNetwork Program Cohort 3.0, a six‑month acceleration program initiated by the #GovernmentofKarnataka and implemented by DERBI Foundation and SHINE Foundation.\n\n👉 Apply now for Cohort 3: https://lnkd.in/g9MV3y2X\n\nLet’s continue building Karnataka’s innovation ecosystem together! 🌱\n\nIT BT Department, Karnataka| Startup Karnataka | Karnataka Digital Economy Mission (KDEM) | TiE Bangalore | TiE Mangaluru | Sahyadri College of Engineering & Management | BHIVE Workspace\n\nRohan Prem Sagar | Sathyanarayana B V | Suvin Narayan | Bharath Chandra BK | Johnson Tellis | Ravindra M.K | Vijetha Shastry | Shivi Jain | Avinash N Bhat | Apoorva Achar | Bhavani G | Santhiya S | Sowmya Sathish",
+        "scraped_at": "2026-12-11T02:37:55.048161",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.26718311190605165,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:32:16.693102",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 912,
+            "pattern_analysis": {
+              "total_score": 0.4,
+              "category_scores": {
+                "strong_indicators": 0.4,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "Apply now"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.25206759572029114,
+              "similarities": [
+                0.30411648750305176,
+                0.25240933895111084,
+                0.29563015699386597,
+                0.2879716157913208,
+                0.12021030485630035
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "29 September 2026"
+              ],
+              "deadline_indicators": [
+                "Close"
+              ],
+              "temporal_score": 0.7,
+              "has_deadlines": true
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9749189019203186,
+              "adjusted_score": 0.4874594509601593,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/derbifoundation_digikey-derbi-ideathon-series-2026-activity-7536283301548892160-K4px",
+        "timestamp": "1d",
+        "text": "🚀 Calling all #studentinnovators, #aspiringentrepreneurs, #technologyenthusiasts, and #product builders across #Bengaluru!\n\nHave an idea that can solve a real-world problem? Here's your opportunity to turn that idea into reality.\n\nDERBI Foundation, in partnership with DigiKey Global Capability Center, produly presents the DigiKey–DERBI #Ideathon Series 2026, a platform designed to identify and support the next generation of #innovators from #engineering #colleges and universities. \n\nWhether you're passionate about #electronics, #hardware innovation, #deeptech #solutions, or #emergingtechnologies, this ideathon provides the right ecosystem to transform your concept into a functional #prototype.\n\nParticipants will receive: \n✅ Industry expert mentorship\n✅ Product development bootcamp\n✅ Technical guidance for prototype development\n✅ Access to innovation and startup ecosystem experts\n✅ Win attractive cash rewards upto 30,000 INR\n\nIf you're a #studentinnovator, #startup aspirant, #engineer, #maker, or technology enthusiast looking to create impact through innovation, this is your chance to showcase your talent, learn from #industry leaders, and take your idea from concept to creation.\n\n📢 Apply now before 15th December 2026 and start building the future!\nhttps://lnkd.in/ei7WpAbZ\n\nRohan Prem Sagar Sathyanarayana B V Bhavani G Santhiya S Akil Kumar Sowmya Sathish Avinash N Bhat Wai Chun Chen \n\nDayananda Sagar College of Engineering - DSCE DSATM Official Dayananda Sagar University Dayananda Sagar Institutions Dayananda Sagar University- DSU Dayananda Sagar Business Academy (DSBA) Alumni Network DSATM DSI FICCI TiE Bangalore \n\n#DigiKey #DERBIFoundation #DigiKeyDERBIIdeathon #Ideathon2026 #StudentInnovation #EngineeringStudents #CollegeStudents #CampusInnovation #StudentEntrepreneurs #Innovation #Entrepreneurship #StartupIndia #FutureFounders #YoungEntrepreneurs #ProductDevelopment #PrototypeDevelopment #ElectronicsEngineering #HardwareInnovation #DeepTech #TechnologyInnovation #BangaloreStartups #Bengaluru #NammaBengaluru #StartupKarnataka #MakersCommunity",
+        "scraped_at": "2026-12-11T02:37:55.048167",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.46285814632972083,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:32:16.923627",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1365,
+            "pattern_analysis": {
+              "total_score": 0.4,
+              "category_scores": {
+                "strong_indicators": 0.4,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "Apply now"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "SINE"
+                ],
+                "government_schemes": [
+                  "SINE"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.2894400656223297,
+              "similarities": [
+                0.29968690872192383,
+                0.3944321870803833,
+                0.3475225865840912,
+                0.23830033838748932,
+                0.16725829243659973
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "15th December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [
+                "30,000"
+              ],
+              "financial_terms": [
+                "Series",
+                "INR"
+              ],
+              "financial_score": 0.8,
+              "has_funding_amounts": true
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [
+                  "prototype"
+                ],
+                "amounts": [
+                  "INR",
+                  "upto"
+                ]
+              },
+              "context_score": 0.3333333333333333,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.844352126121521,
+              "adjusted_score": 0.4221760630607605,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/derbifoundation_nationalstartupday-derbifoundation-innovation-activity-7533059484819247104-BOCS",
+        "timestamp": "1w",
+        "text": "Today is the Final Day to Apply | National Startup Awards 6.0🚨\n\nThe application window closes today, November 30, 2026 \n\nA last chance for startups, innovators, entrepreneurs, and student innovators to take your ideas to a national platform.\n\nWith 23 total categories including 20 sectoral categories across key emerging sectors and 3 special categories dedicated to Women-led Startups, North-East Startups, and Students— this is a premier opportunity to showcase your innovation, gain national recognition, and win prize money of up to Rs.25 Lakh per award.\n\nIf you’re building something impactful, don’t miss this final window to submit your application!\n\n🔗 Apply now: startupindia.gov.in\n\n\n#NationalStartupDay #DERBIFoundation #Innovation #Entrepreneurship #DayanandaSagar #MVP #StartupLife #GrowthStrategy\n\nDr.Premachandra Sagar | Rohan Prem Sagar | Sathyanarayana B V | Bhavani G  |Santhiya S | Sowmya Sathish  | Akil Kumar | \n\nDayananda Sagar Institutions | Dayananda Sagar College of Engineering - DSCE  | SCMS- UG Dayananda Sagar University | Startup India | Startup Karnataka | Karnataka Digital Economy Mission (KDEM) |  IT BT Department, Karnataka |DigiKey | Department of Science & Technology, Government of India |Dayananda Sagar University- DSU  | Sagar Hospitals | CDSIMER",
+        "scraped_at": "2026-12-11T02:37:55.048171",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.5757551836967469,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:32:17.146397",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1162,
+            "pattern_analysis": {
+              "total_score": 0.4,
+              "category_scores": {
+                "strong_indicators": 0.4,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "Apply now"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "Startup India",
+                  "Government of India"
+                ],
+                "government_schemes": [
+                  "Startup India",
+                  "Government of India"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.3658375144004822,
+              "similarities": [
+                0.4513627588748932,
+                0.367842435836792,
+                0.46579182147979736,
+                0.32201382517814636,
+                0.22217682003974915
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "November 30, 2026"
+              ],
+              "deadline_indicators": [
+                "closes"
+              ],
+              "temporal_score": 0.7,
+              "has_deadlines": true
+            },
+            "financial_analysis": {
+              "amounts_found": [
+                "25",
+                "25",
+                "25"
+              ],
+              "financial_terms": [
+                "money",
+                "Rs.",
+                "Lakh"
+              ],
+              "financial_score": 0.8,
+              "has_funding_amounts": true
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": [
+                  "lakh",
+                  "up to"
+                ]
+              },
+              "context_score": 0.19999999999999998,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.63518226146698,
+              "adjusted_score": 0.31759113073349,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/fittiitdelhi/": [],
+    "https://www.linkedin.com/company/social-alpha/": [
+      {
+        "url": "https://www.linkedin.com/posts/activity-7535546793426571264-mY5w",
+        "timestamp": "3d Edited",
+        "text": "Much has been written this week about Warren Buffett's wisdom. But his biggest lesson for philanthropy is not in his shareholder letters.\n\nThe greatest capital allocator of our time decided someone else would allocate his capital better. Then he got out of the way.\n\nNo naming rights. No perpetual endowment. No pet theory of change. A deadline to spend it. No monument.\n\nOur sector mostly does the opposite. Smaller cheques, longer strings. Restricted grants, boilerplate RFPs, dashboards for every rupee. Control dressed up as accountability.\n\n\nThe richest tribute to Buffett would be one cheque, written to someone you believe in, with no strings.\n#SkinInTheGame #WarrenBuffett #philanthropy",
+        "scraped_at": "2026-12-11T02:37:55.048177",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.12688702434301374,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:34:28.698287",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 645,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.1476529836654663,
+              "similarities": [
+                0.1597532033920288,
+                0.21376051008701324,
+                0.17172124981880188,
+                -0.024535052478313446,
+                0.21756505966186523
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [
+                "deadline"
+              ],
+              "temporal_score": 0.4,
+              "has_deadlines": true
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "capital"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.5895630717277527,
+              "adjusted_score": 0.29478153586387634,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/social-alpha_work-in-progress-december-2026-activity-7535661811853930497-4Fj1",
+        "timestamp": "3d",
+        "text": "Work in Progress – December 2026 edition is here!\n \nTaking an innovation from development to adoption involves more than proving that a technology works. It also means building trust and creating systems around people who take a chance on innovation. This edition explores how Social Alpha and its ecosystem partners are working to de-risk innovation for everyone, especially those who ultimately adopt and rely on these technologies.\n \nAcross the portfolio, we bring you updates on significant funding milestones, international partnerships, new market opportunities and recognitions for start-ups working across healthcare, agriculture, climate and space.\n \nThis edition also features Sustain Plus initiatives advancing cleaner mobility and women-led enterprises in Haryana and Bihar, alongside the Social Alpha Living Lab's engagement with government departments in U.P exploring more avenues for state participation.\n \nFrom strengthening market linkages to building institutional partnerships, these stories offer a glimpse into the many ways the innovation ecosystem is burgeoning. \n\nSubscribe to receive future editions in your inbox: https://lnkd.in/gw6bPWVh\n\nExplore past editions here: https://lnkd.in/gh4aF9cq\n\nManoj Kumar | Ganesh Neelam | Dr Kavita Singh | Neeraj Jain | Harish Hande\n\n#WorkInProgress #InnovationForImpact",
+        "scraped_at": "2026-12-11T02:37:55.048182",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.08934088379144667,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:34:28.892871",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1235,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.2709027826786041,
+              "similarities": [
+                0.22522380948066711,
+                0.4111253619194031,
+                0.3006788194179535,
+                0.2755347192287445,
+                0.14195102453231812
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "funding"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.7482186555862427,
+              "adjusted_score": 0.37410932779312134,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/activity-7534872588603260928-v652",
+        "timestamp": "5d",
+        "text": "Some prizes change a founder's life. Unrestricted money, real recognition, doors that stay open. They deserve every bit of the gratitude they get.\n\nBut for many social sector founders, the prize circuit has become a substitute for the market. Challenges. Fellowships. Felicitations. A photo on stage, and the founder flies home to work out how to make the next payroll.\n\nA prize tells a founder the jury believed in them. A purchase order tells them a customer needed them. One is recognition. The other is evidence. The best prizes can buy a founder time to earn a purchase order. None of them replaces it.\n\nAnd then there are intermediaries who hand out someone else's money as a prize and add the winner to their \"portfolio\" and \"pitch deck\". No risk taken. No capital at stake. Full credit claimed. That is not a portfolio. It is a photo album.\n\nNot a prize. A purchase order?\n#SkinInTheGame #GyaanNahiDhandha\nSocial Alpha Sustain Plus",
+        "scraped_at": "2026-12-11T02:37:55.048187",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.19027120500802994,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:34:29.098784",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 904,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "ITC"
+                ],
+                "government_schemes": [],
+                "corporate_funders": [
+                  "ITC"
+                ],
+                "incubators": []
+              },
+              "entity_score": 0.5,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.26808983087539673,
+              "similarities": [
+                0.22700248658657074,
+                0.3686828017234802,
+                0.39693495631217957,
+                0.1739853322505951,
+                0.17384344339370728
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "money",
+                "capital"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.8023092150688171,
+              "adjusted_score": 0.40115460753440857,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/deshpandestartups/": [
+      {
+        "url": "https://www.linkedin.com/posts/deshpandestartups_womeninbusiness-womenentrepreneurs-startupindia-activity-7536669135859081216-C4Hp",
+        "timestamp": "20h Edited",
+        "text": "We've backed women founders before. Now we're going further.\nSomething new is brewing for women co-founded startups from non-metro India!\n\nMore soon. Stay tuned.\n\nAvendus | Ranu Vohra | Gaurav Deepak | Kaushal Aggarwal | Priya Beck | Snehul Singh | Snehal Mhatre | Erica Yaeger | Suganthan Annadurai  | Desh Deshpande | Raju Reddy | Phani Sama | Manish Jaiswal | Ramanathan (Ram) Narayanan | Rachit Parekh | Rupal Dandia | Kakatiya Sandbox | Satya Kedar | Pranay Mudigonda | Rohini Ghatpande | Nitu Shah | Shravani Pawar | Sharmistha Mondal | Alina Alam\n\n#WomenInBusiness #WomenEntrepreneurs #StartupIndia #Tier2India #DeshpandeStartups",
+        "scraped_at": "2026-12-11T02:37:55.048192",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.05640800222754478,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:35:09.325599",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 550,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.23996968567371368,
+              "similarities": [
+                0.25864899158477783,
+                0.2445087432861328,
+                0.35593199729919434,
+                0.14410889148712158,
+                0.19664983451366425
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.8165019750595093,
+              "adjusted_score": 0.40825098752975464,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/deshpandestartups_deshpandestartups-womenentrepreneurs-startupvalidation-activity-7536327649405693952-20gX",
+        "timestamp": "1d Edited",
+        "text": "Validate Before You Build!\n\nHave a startup idea? Discover how to turn it into a market-ready business!\nJoin Snehal Chaitanya Co-founder & CEO of Wheedle - ReEarth Tech Pvt Ltd, an award-winning circular economy startup, as she shares her inspiring entrepreneurial journey and practical insights into startup validation.\nAn initiative by Deshpande Startups for aspiring women entrepreneurs and early-stage founders.\n 11 December 2026 | 5:30 – 6:30 PM IST\n\nOnline via Zoom Link - https://lnkd.in/dJZgA8mc \nWebinar Registration Form : https://lnkd.in/dc9hETCQ\n\nValidate. Build. Grow.\n\nRaju Reddy | Phani Sama | Manish Jaiswal | Ramanathan (Ram) Narayanan | Rachit Parekh | Rupal Dandia | Varadh Kulkarni | Satya Kedar | Chandrani Roy | Chetan Madivalar | Pranay Mudigonda | Swapnal Khandare | Aditi J | Abhishek kajagar | Mohammed Shakib Gadagkar\n\n#DeshpandeStartups #WomenEntrepreneurs #StartupValidation #WomenFounders",
+        "scraped_at": "2026-12-11T02:37:55.048197",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.3060003525018692,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:35:09.543910",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 789,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "SINE"
+                ],
+                "government_schemes": [
+                  "SINE"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.3641040027141571,
+              "similarities": [
+                0.3778168559074402,
+                0.39388325810432434,
+                0.44193118810653687,
+                0.29197514057159424,
+                0.31491348147392273
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "11 December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [
+                "11"
+              ],
+              "financial_terms": [],
+              "financial_score": 0.5,
+              "has_funding_amounts": true
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.6553900837898254,
+              "adjusted_score": 0.3276950418949127,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/deshpandestartups_deshpandestartups-yuvavalidate-chroniclesday-activity-7535394156416757762-kgYi",
+        "timestamp": "4d Edited",
+        "text": "Celebrating YUVA Validate Chronicles Day!\nA 5-week journey empowering student founders to validate their startup problem, solution, and market.\n\nChronicles Day marks not just the culmination of this journey, but the beginning of new possibilities, stronger ideas, and exciting opportunities. As our aspiring entrepreneurs take their next steps, we celebrate their learning, progress, and the entrepreneurial spirit that drives them forward.\n\nCongratulations to all 16 student startups on completing the program!\n\nA heartfelt thank you to our distinguished jury members, shashank Rao, Co-Founder of Aarambh.tech, and Abhishek kajagar, Associate – Senior Executive, Startup Programs at Deshpande Startups . We were also honoured to have Prasanna Kulkarni, entrepreneur, brand consultant, and Co-Founder of Think Media Corp and Think Digital Corp, as our Chief Guest. \n\nHere's to our founders, their ideas, and the exciting entrepreneurial journeys ahead!\n\nDesh Deshpande | Raju Reddy | Phani Sama | Manish Jaiswal | Ramanathan (Ram) Narayanan | Rachit Parekh | Rupal Dandia | Varadh Kulkarni | Satya Kedar  | Chandrani Roy | Chetan Madivalar | Pranay Mudigonda | Swapnal Khandare | Abhishek kajagar | Aditi J\n\n#DeshpandeStartups #YUVAValidate #ChroniclesDay #StudentFounders #BuildingForBharat #Entrepreneurship",
+        "scraped_at": "2026-12-11T02:37:55.048202",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.05991469323635101,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:35:09.747420",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1199,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.3
+              },
+              "matched_patterns": [
+                "Congratulations to"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.23698577284812927,
+              "similarities": [
+                0.236484095454216,
+                0.251501202583313,
+                0.3140890896320343,
+                0.2127120941877365,
+                0.17014238238334656
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9746730923652649,
+              "adjusted_score": 0.48733654618263245,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/venture-center-pune/": [
+      {
+        "url": "https://www.linkedin.com/posts/venture-center-pune_science-business-publiclectures-activity-7536111972862283776-9j2K",
+        "timestamp": "2d Edited",
+        "text": "It doesn’t get bigger — or better — than this!\n\nWhen two distinguished minds from the worlds of #science and #business share the same stage, you don't want to miss it.\n\nTo celebrate 20 years of Venture Center, we are bringing together two exceptional speakers for two special #publiclectures right here in #pune:\n\n(1) Prof. Julia Kornfield\nProfessor of Chemical Engineering, Caltech\nSupernormal Vision Invented in India\n\n(2) Prof. Rishikesha Krishnan\nVice-Chancellor, Ashoka University; Former Director, IIM Bangalore and IIM Indore\nTechnology, Innovation and Competitiveness\n\nSeats are limited. Register now: the event is free and open to all!\n\n📅 Friday, 18 December 2026 | 2:30–4:00 PM\n📍 Auditorium, CSIR-NCL, Pune\n👉 Register here: https://lnkd.in/gzewvvC3\n\nPremnath Venugopalan Manisha Premnath National Chemical Laboratory CSIR- National Chemical Laboratory",
+        "scraped_at": "2026-12-11T02:37:55.048207",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.08743768081068992,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:35:41.436549",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 793,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.12079723179340363,
+              "similarities": [
+                0.12911975383758545,
+                0.20502743124961853,
+                0.13919374346733093,
+                0.17506268620491028,
+                -0.04441751539707184
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "18 December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9727238416671753,
+              "adjusted_score": 0.48636192083358765,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/activity-7535563771113664512-hYXl",
+        "timestamp": "3d Edited",
+        "text": "We are delighted to share that Dr. Ashish Kishore Lele, Director, CSIR-NCL, Pune, has been honoured with the prestigious Punekar of the Year Award 2026 by Punekar News in the category of Excellence in Science, Research & Technology Leadership.\nThe recognition acknowledges his significant contributions to advancing polymer science and his leadership in bringing together researchers and industry to develop hydrogen fuel-cell technology.\nGeneral (Dr.) Manoj Naravane (Retd.), former Chief of the Army Staff (COAS), Indian Army, who was the Chief Guest, presented the award during the ceremony held at the Hyatt Regency Pune.\nHeartiest congratulations to Dr. Ashish Lele on this well-deserved recognition!\nCSIR India Ashish Lele General Manoj Naravane (Retd) Punekar News CSIR-NIScPR CSIR Jigyasa\n#CSIRNCL #punekaroftheyear2026 #scienceandtechnology #ResearchExcellence #PolymerScience #hydrogenfuelcells #ScientificLeadership",
+        "scraped_at": "2026-12-11T02:37:55.048212",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.03304098080843687,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:35:41.647882",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 796,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.3
+              },
+              "matched_patterns": [
+                "congratulations to"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.06184302642941475,
+              "similarities": [
+                0.05761679261922836,
+                0.09843950718641281,
+                0.09018009901046753,
+                0.08389487862586975,
+                -0.02091616578400135
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9505810737609863,
+              "adjusted_score": 0.47529053688049316,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/venture-center-pune_horizoneurope-researchandinnovation-eufunding-activity-7535663576003477504-aqWD",
+        "timestamp": "3d",
+        "text": "How can Indian researchers and innovators tap into Horizon Europe, the European Union’s flagship research and innovation funding programme?\n\nJoin us for an insightful talk by Dr Tobias Bauer, Founder & CEO, Achieverlab, Germany, as he shares information and practical insights into Horizon Europe, its funding opportunities and how Indian researchers and institutions can participate.\n\nWith India's expected association with Pillar 2 from January 2027, the session will explore opportunities for collaboration, research funding and participation across key thematic areas.\n\n📅 Date: Wednesday, 9 December 2026\n⏰ Time: 11:00 AM – 12:00 noon\n📍 Venue: Lecture Theatre, 900 NIP, Venture Center, Pune\n💻 Mode: Hybrid\n\nRegister now: https://lnkd.in/g-UfQAQh\n\n#HorizonEurope #ResearchAndInnovation #EUFunding #DeepTech #ResearchCollaboration #VentureCenter #TechEx\n\nPremnath Venugopalan Manisha Premnath Niruta Killedar Dr. Mugdha Potnis-Lele",
+        "scraped_at": "2026-12-11T02:37:55.048216",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.20635559409856796,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:35:41.850680",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 805,
+            "pattern_analysis": {
+              "total_score": 0.3,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.3,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "innovation funding"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.26576489210128784,
+              "similarities": [
+                0.343309611082077,
+                0.3638753890991211,
+                0.333481103181839,
+                0.16931578516960144,
+                0.11884249746799469
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "9 December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "funding"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.6596344113349915,
+              "adjusted_score": 0.3298172056674957,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/venturestudio1/": [
+      {
+        "url": "https://www.linkedin.com/posts/venturestudio1_venturestudio-ahmedabaduniversity-pitchin180seconds-activity-7536377976230416384-onAa",
+        "timestamp": "1d Edited",
+        "text": "Is your startup ready for its next investor conversation?\n\nJoin VentureStudio, Ahmedabad University, and PitchIn180seconds for the Investor Ready Workshop & Startup Pitching Session, part of the National Startup Incubation Program 2026.\n\nExplore what investors look for, sharpen your pitch deck, and strengthen your understanding of valuation, unit economics, and fundraising. Selected founders will also get the opportunity to pitch and receive live mentor feedback.\n\nDate: 22nd December 2026\nTime: 11:30 AM - 3:30 PM\nVenue: Room 100, University Center, Central Campus, Ahmedabad University\n\nRegister Now: https://lnkd.in/deZZsbHa\n\n#VentureStudio #AhmedabadUniversity #Pitchin180Seconds #NationalStartupIncubationProgram #InvestorReadyWorkshop #InvestorReadiness #StartupPitch #PitchDeck #StartupFunding #Fundraising #StartupMentorship #StartupIncubation #EarlyStageStartups #StartupNetworking #Entrepreneurship #StartupEcosystem #GujaratStartups #AhmedabadStartups #StartupIndia #FoundersCommunity",
+        "scraped_at": "2026-12-11T02:37:55.048222",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.29359639108180996,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:36:15.557127",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 602,
+            "pattern_analysis": {
+              "total_score": 0.3,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.3,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "Incubation Program"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "ITC"
+                ],
+                "government_schemes": [],
+                "corporate_funders": [
+                  "ITC"
+                ],
+                "incubators": []
+              },
+              "entity_score": 0.5,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.39604586362838745,
+              "similarities": [
+                0.4979950785636902,
+                0.3817237615585327,
+                0.5117696523666382,
+                0.400037944316864,
+                0.188702791929245
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "22nd December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.5675804615020752,
+              "adjusted_score": 0.2837902307510376,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/venturestudio1_builtforinnovators-venturestudio-ahmedabaduniversity-activity-7534590215362101248-Zbwj",
+        "timestamp": "6d",
+        "text": "AI is changing how we learn, work and turn ideas into reality. It is making experimentation more accessible and helping people move from a concept to something they can test and improve in hours. For students and founders, this opens up more opportunities to explore problems, try new approaches and learn through building.\n\nClaude Community India is bringing this change to local builder communities through initiatives like the Claude Fable 5.2 Build Day. Gujarat’s first Claude Build Day. \n\nAt VentureStudio, Ahmedabad University, 100 builders came together to turn ideas into working prototypes in just four hours. From first-time student builders to founders exploring new possibilities, the day demonstrated what access to AI tools and a collaborative environment can make possible.\n\n#BuiltForInnovators\n\n#VentureStudio #AhmedabadUniversity #Claude #Anthropic #ClaudeCommunityIndia #BuildDay #Ahmedabad #Gujarat #ArtificialIntelligence #GenerativeAI #Innovation #BuilderCommunity #StartupEcosystem #Entrepreneurship #Prototyping #LearningByDoing",
+        "scraped_at": "2026-12-11T02:37:55.048226",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.06616515298684437,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:36:15.743476",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 785,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.20394107699394226,
+              "similarities": [
+                0.20923231542110443,
+                0.25852081179618835,
+                0.2585560083389282,
+                0.22706100344657898,
+                0.06633536517620087
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [
+                  "prototype"
+                ],
+                "amounts": []
+              },
+              "context_score": 0.13333333333333333,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.8896263241767883,
+              "adjusted_score": 0.44481316208839417,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/venturestudio1_venturestudio-ahmedabaduniversity-himlandcapitaladvisors-activity-7534197431945793536-Pg4s",
+        "timestamp": "1w",
+        "text": "Fundraising comes with big questions. Bring yours to Finance Unplugged - Navigating the Fundraising Journey, a live session and Q&A hosted by VentureStudio at Ahmedabad University with Himland Capital Advisors.\n\nJoin Siddhant Gupta and Sonakshi Gupta of Himland Capital Advisors, to explore fundraising, valuation, investor readiness and financial management.\n\nDate: 11th December 2026\nTime: 4-6 PM IST\nOnline via Google Meet - Will be shared after registration\n\nRegister now: https://lnkd.in/dJgRhWTz\n\nWhether you’re preparing to raise capital or working through your venture’s financial decisions, join the conversation.\n\n#VentureStudio #AhmedabadUniversity #HimlandCapitalAdvisors #FinanceUnplugged #StartupFundraising #StartupFinance #InvestorReadiness #StartupValuation #FinancialManagement #Entrepreneurship #StartupFounders #StartupIndia #StartupEcosystem #FounderCommunity #FundingJourney",
+        "scraped_at": "2026-12-11T02:37:55.048231",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.14637262374162674,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:36:15.943794",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 594,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.3583056330680847,
+              "similarities": [
+                0.4324389100074768,
+                0.3469480276107788,
+                0.4289103150367737,
+                0.230437770485878,
+                0.35279321670532227
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "11th December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [
+                "Finance",
+                "Capital",
+                "capital"
+              ],
+              "financial_score": 0.3,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "neutral",
+              "sentiment_score": 0.7050711512565613,
+              "adjusted_score": 0.35253557562828064,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/cultiv8coimbatore/": [
+      {
+        "url": "https://www.linkedin.com/posts/cultiv8coimbatore_unnati-se-pragati-unnati-ai-20-roadshow-activity-7533386914037497856-mUDM",
+        "timestamp": "1w",
+        "text": "🚀 UNNATI SE PRAGATI – Unnati AI 2.0 Roadshow comes to Coimbatore! \n\nAn initiative by Microsoft & FITT IIT Delhi, powered by Microsoft Elevate.\n\n📍Seminar Hall, Adjacent to StartupTN Coimbatore Regional Hub, Tamil Nadu Agricultural University, Coimbatore.\n🗓️ 2nd December 2026\n\nWhat’s in it for you:\n💰 Grant funding for startups (up to ₹30 Lacs)\n🤖 Expert AI Developer Training by a Microsoft trainer\n🤝 Curated interaction with incubation leaders\n\n👉 Register now: https://lnkd.in/gU3H-U5P",
+        "scraped_at": "2026-12-11T02:37:55.048237",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.33765917330980305,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:36:50.153418",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 455,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "FITT"
+                ],
+                "government_schemes": [
+                  "FITT"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.2291775941848755,
+              "similarities": [
+                0.1701764166355133,
+                0.2706809937953949,
+                0.3169329762458801,
+                0.378592848777771,
+                0.009504721499979496
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "2nd December 2026"
+              ],
+              "deadline_indicators": [],
+              "temporal_score": 0.3,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [
+                "30",
+                "30"
+              ],
+              "financial_terms": [
+                "funding",
+                "Grant"
+              ],
+              "financial_score": 0.8,
+              "has_funding_amounts": true
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": [
+                  "₹",
+                  "up to"
+                ]
+              },
+              "context_score": 0.19999999999999998,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.7313013672828674,
+              "adjusted_score": 0.3656506836414337,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/cultiv8coimbatore_national-startup-awards-60-575-activity-7533153546708434944-5u2d",
+        "timestamp": "1w",
+        "text": "🏆 National Startup Awards 6.0\n\n💰 ₹5.75 crore total prize pool\n🎯 ₹25 lakh per category winner\n🏆 20 sectoral + 3 special categories\n🤝 Investor connects, corporate pilots & global exposure\n *Last date to Apply - 30.11.2026*\n\n📅 Winners announced: 16 January 2027\n\nhttps://lnkd.in/dzVQmbNk\n\nDPIIT-recognised startups — Apply Now!",
+        "scraped_at": "2026-12-11T02:37:55.048241",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.3169168444474538,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:36:50.323450",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 295,
+            "pattern_analysis": {
+              "total_score": 0.10000000000000003,
+              "category_scores": {
+                "strong_indicators": 0.4,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.3
+              },
+              "matched_patterns": [
+                "Apply Now",
+                "Winners announced"
+              ],
+              "pattern_count": 2
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [],
+                "government_schemes": [],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.0,
+              "has_credible_source": false
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.3050227165222168,
+              "similarities": [
+                0.37607839703559875,
+                0.38652628660202026,
+                0.4169657230377197,
+                0.19793610274791718,
+                0.14760713279247284
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "16 January 2027"
+              ],
+              "deadline_indicators": [
+                "Last date"
+              ],
+              "temporal_score": 0.7,
+              "has_deadlines": true
+            },
+            "financial_analysis": {
+              "amounts_found": [
+                "5.75",
+                "25",
+                "5.75",
+                "25"
+              ],
+              "financial_terms": [
+                "lakh",
+                "crore"
+              ],
+              "financial_score": 0.8,
+              "has_funding_amounts": true
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [
+                  "pilot"
+                ],
+                "amounts": [
+                  "lakh",
+                  "crore",
+                  "₹"
+                ]
+              },
+              "context_score": 0.4333333333333333,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.7132041454315186,
+              "adjusted_score": 0.3566020727157593,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/cultiv8coimbatore_happy-coimbatore-day-activity-7530903813868937216-EHdM",
+        "timestamp": "2w",
+        "text": "Happy Coimbatore Day!!",
+        "scraped_at": "2026-12-11T02:37:55.048246",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.0,
+          "analysis_message": "Insufficient content",
+          "analyzed_at": "2026-12-11T02:36:50.323471",
+          "version": "2.0"
+        }
+      }
+    ],
+    "https://www.linkedin.com/company/icreatenextgen/": [
+      {
+        "url": "https://www.linkedin.com/posts/icreatenextgen_icreatewithyou-iltac-lighterthanair-activity-7536281260823003137-M91o",
+        "timestamp": "1d",
+        "text": "Your prototype has lift. Does it have a launchpad?\n\nPresenting the iCreate Lighter Than Air Challenge (iLTAC), for innovators ready to take their technology out of the lab and up into the real world.\n\nHere's your lift-off kit:\n\n- Live and build at iCreate through a fully residential acceleration programme\n- Test and refine with labs, rapid prototyping and software credits\n- Get help sourcing the components you need\n- Learn from experts on technology, business models and IP\n- Pitch for investment from a pool of up to ₹2 crore\n- Aim for take-off with opportunities for paid pilots and incubation\n\nEach selected team gets in-kind benefits worth about ₹6 lakh.\n\nYou bring the research and a working prototype or proof of concept. Startups, innovators, academics and researchers, this one's for you.\n\n⏳ Apply by 17 January 2027\n https://lnkd.in/dgKcwQi2\n\nKnow More: https://lnkd.in/dM_nHjWH\n\n#iCreateWithYou #iLTAC #LighterThanAir #DeepTech #Innovation\n\nAvinash Punekar | Dr Guru | Dr. Sanjeev K Yadav | Dr. Raashid Saiyed | Dr.Praveen D. | Siddharth Pareek | Rakhee Garg | Ankush Pathania | Prasen Vinchurkar | iDEX - DIO | IN-SPACe | Tata Institute of Fundamental Research | Startup India | E-Cell, IIT Bombay | CSIR - National Aerospace Laboratories (NAL) | Ahmedabad Textile Industry's Research Association (ATIRA) | E-Cell IIT Madras | Entrepreneurship Cell, IIT Kharagpur | Foundation for Innovation and Technology Transfer, IIT Delhi | Sharda Launchpad",
+        "scraped_at": "2026-12-11T02:37:55.048251",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.6233262637257577,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:37:54.511153",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1346,
+            "pattern_analysis": {
+              "total_score": 0.4,
+              "category_scores": {
+                "strong_indicators": 0.4,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [
+                "Apply by"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "Startup India",
+                  "SINE",
+                  "ITC"
+                ],
+                "government_schemes": [
+                  "Startup India",
+                  "SINE"
+                ],
+                "corporate_funders": [
+                  "ITC"
+                ],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.28949564695358276,
+              "similarities": [
+                0.3119952380657196,
+                0.3147953450679779,
+                0.30853909254074097,
+                0.3283587098121643,
+                0.18378996849060059
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [
+                "17 January 2027"
+              ],
+              "deadline_indicators": [
+                "Apply by"
+              ],
+              "temporal_score": 0.7,
+              "has_deadlines": true
+            },
+            "financial_analysis": {
+              "amounts_found": [
+                "2",
+                "6",
+                "2",
+                "6",
+                "2"
+              ],
+              "financial_terms": [
+                "lakh",
+                "investment",
+                "crore"
+              ],
+              "financial_score": 0.8,
+              "has_funding_amounts": true
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [
+                  "prototype",
+                  "proof of concept",
+                  "pilot"
+                ],
+                "amounts": [
+                  "lakh",
+                  "crore",
+                  "₹",
+                  "up to"
+                ]
+              },
+              "context_score": 0.8000000000000002,
+              "is_startup_relevant": true
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.5960766673088074,
+              "adjusted_score": 0.2980383336544037,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/icreatenextgen_icreatewithyou-assam-innovation-activity-7535987956164059136-3CA3",
+        "timestamp": "2d",
+        "text": "Strengthening the innovation ecosystem in Assam and the North-East.\n\niCreate was pleased to be part of the NITI Aayog Stakeholder Consultation on the Frontier Region Program in Assam, held in Guwahati. Siddharth Pareek, Head - Strategic Alliances, represented iCreate.\n\nThe consultation focused on strengthening Atal Tinkering Labs, teacher capacity and the innovation ecosystem.\n\nThe consultation was chaired by Dr. Joram Aniya, Member, NITI Aayog, in the presence of Dr Ranoj Pegu, Hon'ble Minister of Education, Tribal Affairs (Plain) and IT, Assam, and co-chaired by Dr. Ravi Kota, IAS, Chief Secretary, Assam. Participants included senior government representatives, the Assam Innovation and Startup Foundation (AISF), select startups and ecosystem partners.\n\nThe session was held alongside the North-East Seva First Innovation Challenge 2026 Grand Finale and Innovation Conclave.\n\nWe thank NITI Aayog Official, Atal Innovation Mission Official and the Government of Assam for the opportunity, and look forward to supporting young innovators and entrepreneurs across the region.\n\n#iCreateWithYou #Assam #Innovation #NESFIC2026 #ViksitBharat2047\n\nAvinash Punekar | Dr Guru | Dr. Sanjeev K Yadav | Dr. Raashid Saiyed | Dr.Praveen D. | Rakhee Garg | Divyalax Chauhan | Pramit Dash | Government  Of Assam , India",
+        "scraped_at": "2026-12-11T02:37:55.048256",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.26316318809986117,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:37:54.751761",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1245,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.0
+              },
+              "matched_patterns": [],
+              "pattern_count": 0
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "Atal Innovation Mission",
+                  "NITI Aayog"
+                ],
+                "government_schemes": [
+                  "Atal Innovation Mission",
+                  "NITI Aayog"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 1.0,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.2725978493690491,
+              "similarities": [
+                0.2659231722354889,
+                0.4041217565536499,
+                0.3317771255970001,
+                0.2950281500816345,
+                0.06613914668560028
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.8909404277801514,
+              "adjusted_score": 0.4454702138900757,
+              "is_positive": false
+            }
+          }
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/posts/icreatenextgen_nesfic2026-northeastinnovation-assam-activity-7535935062291210240-vOCG",
+        "timestamp": "2d Edited",
+        "text": "iCreate was delighted to be part of the North-East Seva First Innovation Challenge 2026 (NESFIC) 2026 Grand Finale and Northeast Innovation Conclave in Guwahati.\n\nOur CEO, Mr Avinash Punekar, and Head of Strategic Alliances, Mr Siddharth Pareek, had the privilege of interacting with Dr. Ravi Kota, IAS, Chief Secretary, Assam, and Dr Jeevan Basavaraj, IAS, Secretary, Department of Innovation, Incubation and Startups, Assam.\n\nThe interaction was an opportunity to exchange perspectives on nurturing innovators, empowering startups and exploring avenues for collaboration to strengthen the region's innovation ecosystem.\n\nCongratulations to the Government  Of Assam , India and the Assam Innovation and Startup Foundation on bringing the ecosystem together. We look forward to continuing the conversation and contributing to the vision of Ashtalakshmi for Viksit Bharat @2047.\n\n#NESFIC2026 #NortheastInnovation #Assam #StartupIndia #Innovation #Entrepreneurship #ViksitBharat2047\n\nDr Guru | Dr. Sanjeev K Yadav | Dr. Raashid Saiyed | Dr.Praveen D. | Rakhee Garg | Anish Chavda | Ankush Pathania | Amit Golwelkar | Prasen Vinchurkar | Divyalax Chauhan | Parth Suthar | Venushree Patel | Bismanpreet Singh | Vivek Singh | Aditya Aggarwal | Nikunj Chauhan | Neeraj Darwai | Office of the Principal Scientific Adviser to the Government of India",
+        "scraped_at": "2026-12-11T02:37:55.048260",
+        "grant_analysis": {
+          "is_grant_opportunity": false,
+          "confidence_score": 0.20433569788932798,
+          "analysis_message": "Analysis complete",
+          "analyzed_at": "2026-12-11T02:37:54.990632",
+          "version": "2.0",
+          "detailed_analysis": {
+            "text_length": 1235,
+            "pattern_analysis": {
+              "total_score": 0,
+              "category_scores": {
+                "strong_indicators": 0.0,
+                "medium_indicators": 0.0,
+                "weak_indicators": 0.0,
+                "negative_indicators": -0.3
+              },
+              "matched_patterns": [
+                "Congratulations to"
+              ],
+              "pattern_count": 1
+            },
+            "entity_analysis": {
+              "entities": {
+                "funding_bodies": [
+                  "Government of India"
+                ],
+                "government_schemes": [
+                  "Government of India"
+                ],
+                "corporate_funders": [],
+                "incubators": []
+              },
+              "entity_score": 0.7,
+              "has_credible_source": true
+            },
+            "semantic_analysis": {
+              "semantic_score": 0.26944851875305176,
+              "similarities": [
+                0.251025915145874,
+                0.40080225467681885,
+                0.32884320616722107,
+                0.3094542920589447,
+                0.05711686983704567
+              ],
+              "is_semantically_relevant": "False"
+            },
+            "temporal_analysis": {
+              "dates_found": [],
+              "deadline_indicators": [],
+              "temporal_score": 0.0,
+              "has_deadlines": false
+            },
+            "financial_analysis": {
+              "amounts_found": [],
+              "financial_terms": [],
+              "financial_score": 0.0,
+              "has_funding_amounts": false
+            },
+            "context_analysis": {
+              "context_matches": {
+                "sectors": [],
+                "stages": [],
+                "amounts": []
+              },
+              "context_score": 0.0,
+              "is_startup_relevant": false
+            },
+            "sentiment_analysis": {
+              "sentiment_label": "positive",
+              "sentiment_score": 0.9567368030548096,
+              "adjusted_score": 0.4783684015274048,
+              "is_positive": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}
